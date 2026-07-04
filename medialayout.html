@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        .clear-float {
+            clear: both;
+        }
+
+        .header {
+            background-color: rgb(73, 72, 72);
+            color: white;
+            padding: 0 20px;
+            margin: 10px;
+        }
+
+        .header .logo {
+            width: 20%;
+            padding: 20px;
+            float: left;
+
+        }
+
+        .header .menu {
+            width: 60%;
+            float: left;
+
+        }
+
+        .header .logo-btn {
+            display: none;
+        }
+
+        .header .menu .menu-list {
+            list-style: none;
+        }
+
+        .header .menu .menu-list li {
+            padding: 20px;
+            float: left;
+            cursor: pointer;
+
+        }
+
+        .header .menu .menu-list li:hover,
+        .header .menu .menu-list li.active {
+            background-color: black;
+            padding: 20px;
+        }
+
+        .header .user-account {
+            float: right;
+            width: 20%;
+            text-align: right;
+            padding: 20px;
+
+        }
+
+        .sidebar {
+            padding: 0 20px;
+            width: 20%;
+            float: left;
+
+        }
+
+        .sidebar .sidebar-list {
+            background-color: whitesmoke;
+            border: 2px solid rgb(160, 155, 155);
+            border-radius: 6px;
+
+
+        }
+
+        .sidebar .sidebar-list h3 {
+            color: rgb(101, 100, 100);
+            margin: 10px 20px 10px;
+
+
+        }
+
+        .sidebar .sidebar-list ul {
+            list-style: none;
+        }
+
+        .sidebar .sidebar-list ul li a {
+            padding: 10px 20px;
+            text-transform: lowercase;
+            text-decoration: none;
+            color: blue;
+            display: block;
+        }
+
+        .sidebar .sidebar-list ul li a:hover,
+        .sidebar .sidebar-list ul li a.active {
+            background-color: blue;
+            color: white;
+        }
+
+        .content-area {
+            float: right;
+            width: 75%;
+            margin: 10px 20px;
+        }
+
+        .content-area .banner {
+            background-color: whitesmoke;
+            padding: 80px 80px;
+        }
+
+        .content-area .banner h4 {
+            font-size: 70px;
+        }
+
+        .content-area .banner p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            margin-top: 10px;
+            line-height: 20px;
+            color: black;
+
+
+        }
+
+        .content-area .banner a {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background-color: rgb(41, 41, 174);
+            text-decoration: none;
+            display: inline-block;
+            color: white;
+            margin-top: 10px;
+
+        }
+
+        .content-area .banner a:hover,
+        .content-area .banner a.active {
+            background-color: blue;
+            color: white;
+        }
+
+        @media (max-width: 426px) {
+
+            .header {
+                margin: 0;
+                padding: 0px;
+                position: relative;
+            }
+
+            .header .menu {
+                width: 50%;
+                background-color: whitesmoke;
+                position: absolute;
+                display: none;
+                color: white;
+                margin: 0;
+                right: 0;
+                top: 68px;
+
+            }
+
+            .header .logo {
+                width: calc(100% - 80px);
+                padding: 20px 0px 20px 20px;
+            }
+
+
+            .header .menu .menu-list li {
+                margin: 0;
+                padding: 10px 15px;
+                display: block;
+                float: none;
+                color: black;
+            }
+
+            .header .menu .menu-list li.active {
+                padding: 10px 15px;
+                color: white;
+            }
+
+            .header .logo-btn {
+                display: block;
+                margin-left: auto;
+                padding: 3px;
+                width: 50px;
+                float: right;
+                margin-top: 20px;
+                margin-right: 20px;
+            }
+
+            .header .menu .logo-btn i {
+                color: black;
+                font-size: 25px;
+            }
+
+            .sidebar,
+            .content-area {
+                width: 100%;
+                margin: 0;
+                margin-top: 20px;
+            }
+
+            .content-area .banner {
+                padding: 30px;
+            }
+
+            .content-area .banner h4 {
+                font-size: 60px;
+            }
+
+            .content-area .banner a {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="logo">
+            <h2>project name</h2>
+        </div>
+
+        <button class="logo-btn" onclick="$('.menu').toggle()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="menu">
+            <ul class="menu-list">
+                <li class="active">Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>service</li>
+                <li>feedback</li>
+            </ul>
+        </div>
+
+        <div class="clear-float"></div>
+    </div>
+    <div class="sidebar">
+        <div class="sidebar-list">
+            <h3>sidebar</h3>
+            <ul>
+                <li><a href="#" class="active">link1</a></li>
+                <li><a href="#">link2</a></li>
+                <li><a href="#">link3</a></li>
+                <li><a href="#">link4</a></li>
+            </ul>
+            <h3>sidebar</h3>
+            <ul>
+                <li><a href="#" class="active">link1</a>
+                <li><a href="#">link2</a></li>
+                <li><a href="#">link3</a></li>
+                <li><a href="#">link3</a></li>
+                <li><a href="#">link3</a></li>
+                <li><a href="#">link4</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="content-area">
+        <div class="banner">
+            <h4> Hello World</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam suscipit iusto quasi mollitia
+                tempora,similique nulla optio. Sapiente, quos est quasi at, voluptatum totam reiciendis, error natus
+                itaque enim
+                necessitatibus!</p>
+            <a href="#">learn more</a>
+        </div>
+    </div>
+
+
+    </div>
+    <!-- integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+</body>
+
+</html>

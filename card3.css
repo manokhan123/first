@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: initial;
+}
+img{
+max-width: 100%;
+}
+.content{
+    background-color: rgba(0, 100, 0, 0.568);
+    font-size: 0;
+    padding: 20px;
+}
+.page{
+    font-size: 0;
+}
+ .profile{
+    width: 50%;
+    color: white;
+    text-align: center;
+    vertical-align: top;
+    display: inline-block;
+    padding-top: 100px;
+}
+.profile .heading h1{
+    font-size: 150px;
+}
+.profile .sub-heading h2{
+    font-size: 100px;
+}
+
+.card{
+    width: 50%;
+    border: 10px solid gray;
+       display: inline-block;
+       text-align: center;
+       padding: 50px 0;
+       background-color: white;
+}
+.card .image {
+
+}
+.card .image img{
+      border-radius: 50%;
+    height: 400px;
+    width: 400px;
+  
+}
+.card .card-meta{
+    margin-top: 40px;
+}
+.card .card-meta h1{
+    font-size: 50px;
+}
+.card .card-description p,
+.card .rating  p{
+     font-size: 30px;
+     color: rgb(55, 58, 58);
+}

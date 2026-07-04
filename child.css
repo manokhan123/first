@@ -1,0 +1,19 @@
+::selection{
+    color: rgb(115, 205, 50);
+    background-color: rgb(40, 39, 39);
+}
+ul li:first-child:hover{
+   color: white;
+   background-color: pink; 
+   /* display: inline; */
+}
+ul li:last-child:hover{
+   color: white;
+   background-color: blue; 
+     /* display: inline; */
+}
+ul li:nth-child(2n):hover{
+   color: white;
+   background-color: green; 
+     /* display: inline; */
+}

@@ -1,0 +1,348 @@
+<html>
+
+<head>
+    <style>
+        * {
+            box-sizing: border-box;
+             margin: 0px;
+             padding: 0px;
+        }
+
+        .first {
+            width: 100%;
+            height: 50px;
+            border: 2px solid black;
+            background-color: blue;
+            display: flex;
+        }
+
+        .name {
+            color: white;
+            padding: 10px;
+
+        }
+
+        .menu li {
+            list-style: none;
+            float: left;
+            color: white;
+        
+            padding: 10px 20px 20px 20px;
+            cursor: pointer;
+
+        }
+
+        .menu li:hover {
+            color: black;
+            background-color: white;
+        }
+
+        .user {
+            color: white;
+            padding: 10px 20px 10px 800px;
+        }
+        .side{
+            margin: 20px;
+             border: 0px solid gray;
+        width: 20%;
+        height: 400px;
+        padding: 20px;
+             line-height: 1.5;
+             float: left;
+            
+          border-radius: 5px;
+          background-color: rgba(128, 128, 128, 0.143);              
+        }
+    
+       .second h5{
+        text-transform: uppercase;
+       }
+       .second li {
+        list-style: none;
+       }
+       .second li:hover{
+        background-color: blue;
+        color: white;
+       }
+       .third{
+         border: 0px solid gray; /*this is to be removed  */
+        float: right;
+        width: 75%;
+        height: 400px;
+        margin: 20px 20px 0px 2px;
+        border-radius: 5px;
+        padding: 50px 50px 50px 50px;
+        line-height: 2;
+        background-color: rgba(128, 128, 128, 0.095);
+        
+       }
+       .third p {
+        font-size: large;
+       }
+       .third button{
+        border: 2px solid gray;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.26);
+       }
+       .third button:hover{
+        color: white;
+        background-color: gray;
+
+       }
+       .clear{
+        clear: both;
+       }
+       .forth{
+        /* border: 2px solid black; */
+        width: 75%;
+        height: 600px;
+        float: right;
+   
+         margin: 0px 20px 0px 20px;
+       }
+       .pehla {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .pehla   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .pehla  button:hover{
+        color: black;
+        background-color: gray;
+       }
+        .dosra {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .dosra   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .dosra  button:hover{
+        color: black;
+        background-color: gray;
+       }
+
+       .thesra {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .thesra   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .thesra  button:hover{
+        color: black;
+        background-color: gray;
+       }
+
+       .chotha {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .chotha   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .chotha  button:hover{
+        color: black;
+        background-color: gray;
+       }
+
+       .panchwa {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .panchwa   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .panchwa  button:hover{
+        color: black;
+        background-color: gray;
+       }
+       .chatta {
+        /* border: 2px solid black; */
+        width: 33%;
+        height: 300px;
+        line-height: 1.5;
+        padding: 10px;
+        float: right;
+       }
+       .chatta   button{
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 255, 0.124);
+
+       }
+       .chatta  button:hover{
+        color: black;
+        background-color: gray;
+       }
+    </style>
+
+</head>
+
+<body>
+    <div class="first">
+        <Div class="name">
+            <h3>
+                Project Name
+            </h3>
+        </Div>
+        <div class="menu">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div class="user">
+            <p>Logged in as Uername </p>
+        </div>
+
+    </div>
+    <div class="side">
+    <div class="second">
+        <h5>sidebar </h5>
+        <ul>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            </ul>
+    
+      
+        <h5>sidebar </h5>
+        <ul>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            </ul>
+    
+
+  
+        <h5>sidebar </h5>
+        <ul>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            <li>Link</li>
+            </ul>
+    </div>
+    </div>
+<div class="third">
+    <h1>HELLO , WORLD!</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo magni omnis nostrum, reprehenderit odio hic quam pariatur quisquam perferendis earum doloremque, cumque deserunt amet labore qui placeat aspernatur. Eaque, sapiente? 
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi repellendus rem numquam tempore expedita. Eligendi, ipsum repudiandae. Mollitia aut aliquam odio nobis perspiciatis, dolores harum rem ipsum praesentium autem assumenda?
+    </p>
+    <button>Learn more>></button>
+</div>
+<div class="clear"> </div>
+
+<div class="forth">
+    <div class="pehla">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+
+        <div class="dosra">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+
+      <div class="thesra">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+
+      <div class="chotha">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+
+      <div class="panchwa">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+
+
+      <div class="chatta">
+        <h1>Heading</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut tenetur aliquam fugit, dolor culpa.</p>
+
+        <button>View Details>></button>
+
+    </div>
+  
+
+
+
+
+
+
+
+
+
+</div>
+
+
+</body>
+
+</html>

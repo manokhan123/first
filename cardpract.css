@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: initial;
+}
+.card-wrapper{
+    background-color: gray;
+    padding: 50px;
+    font-size: 0;
+    
+}
+
+.card{
+    border: 10px solid white;
+    width: 23%;
+    border-radius: 25px;
+    margin-right: 2.6%;
+    display: inline-block;
+     /* padding: 2px; */
+     overflow: hidden;
+   
+    transition: all .5s;
+        
+
+}
+.card:hover{
+  transform: translateY(10px);
+  box-shadow: 0px 10px 10px black;
+  
+}
+.card:last-child{
+    margin-right: 0;
+}
+  .card .card-pic{
+    background: orange;
+    max-width: 100%;
+    transition: all .3s ease;
+    /* border-radius: 10px 10px 200px 0; */
+   
+    /* border-bottom-right-radius: 360px;  */
+}
+  .card:hover .card-pic{
+   border-bottom-right-radius: 50%;
+  }
+  .card .card-pic .card-icon{
+    font-size: 100px;
+    color: white;
+    padding: 60px 65px;
+  }
+  .card .card-process{
+        padding: 30px 40px;
+      
+  }
+  .card .card-process .card-meta h3{
+    font-size:30px;
+    text-align: center;
+    color: rgb(36, 27, 27);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+   .card .card-process .card-description p{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: rgb(67, 68, 68);
+   }
+   .card .card-process .card-btn{
+    text-align: center;
+   }
+   .card .card-process .card-btn button{
+    text-align: center;
+    padding: 5px 30px;
+    border: 2px solid black;
+    border-radius: 15px;
+    color: white;
+
+   }
+   .navy{
+      background-color:navy;
+   }

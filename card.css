@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: initial;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+.card-wrapper {
+    font-size: 0;
+    background-color: royalblue;
+    padding: 50px;
+}
+
+.intro {
+    width: 20%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.intro h2 {
+    font-size: 50px;
+    color: white;
+}
+
+.card {
+    width: 23%;
+    background-color: whitesmoke;
+    margin-right: 2.65%;
+    border-radius: 20px;
+    vertical-align: middle;
+    overflow: hidden;
+    display: inline-block;
+    transition: all .5s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 5px black;
+}
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.card .card-image img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    /* overflow: hidden; */
+}
+
+.card .card-body {
+    padding: 30px 35px;
+}
+
+.card .card-body .card-meta {
+    margin-bottom: 20px;
+}
+
+.card .card-body .card-meta span {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    color: lightslategray;
+}
+
+.card .card-body .card-heading h3 {
+    font-size: 22px;
+    color: navy;
+}
+
+.card .card-body .card-heading {
+    margin-bottom: 15px;
+}
+
+.card .card-body .card-description p {
+    color: gray;
+    font-size: 16px;
+    line-height: 1.3;
+}

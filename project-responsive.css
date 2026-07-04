@@ -1,0 +1,326 @@
+@media (max-width:565px) {
+    .container-fluid {
+        width: 95%;
+    }
+
+    .contact-icons,
+    .contact-email,
+    .contact-info .contact-button,
+    .location,
+    .call,
+    .wilcon,
+    .board .board-content,
+    .col1,
+    .col2,
+    .cards,
+    .chip,
+
+    .project-cards,
+    .joy-left,
+    .joy-right-section,
+    .blog-entry,
+    .about,
+    .link,
+    .link-services,
+    .have-question,
+    .orange-footer,
+    .nav .nav-list,
+    .nav-bar .container-fluid,
+    .hero-section .hero-para,
+    .hero-section .hero-heading h2,
+    .hero-section .hero-heading,
+    .contact-button button {
+        width: 100%;
+    }
+
+    .primary-btn button {
+        border-radius: 25px;
+        margin-bottom: 5px;
+    }
+
+    .hero-section {
+        margin: 0;
+        padding: 50px 0;
+    }
+
+    .hero-section .hero-heading {
+        padding-top: 0;
+    }
+
+    .contact-icons,
+    .contact-email,
+    .contact-info .contact-button {
+        text-align: center;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .col1-image img {
+        height: 200px;
+        object-fit: cover;
+        width: 100%;
+
+    }
+
+    .col1-image .floating-icon {
+        right: 5px;
+    }
+
+    .col2 {
+        padding: 10px;
+    }
+
+    .col-para {
+        margin: unset;
+    }
+
+    .cards {
+        margin-bottom: 50px;
+    }
+
+    .about ul li {
+        width: 10%;
+    }
+
+    .orange-footer {
+        background: #fc5e28;
+
+    }
+
+    .fitco-section {
+        background-position: center;
+        background-size: cover;
+        padding-bottom: 10px;
+    }
+
+    .fitco-left,
+    .chip,
+    .chip2 {
+        width: 95%;
+        display: block;
+        margin: auto;
+    }
+
+    .chip2 {
+        margin: 10px auto 0;
+    }
+
+    .chip {
+        position: unset;
+    }
+
+    .chip-icon {
+        width: 15%;
+    }
+
+    .primary-btn,
+    .orange-footer p {
+        width: unset;
+    }
+
+    .nav {
+        padding: 10px 20px;
+    }
+
+    .nav .nav-list {
+        margin-top: 10px;
+    }
+
+    .nav .nav-list ul li,
+    .nav .nav-list ul li a {
+        display: block;
+    }
+
+    .nav .nav-list ul li a {
+        padding: 10px;
+    }
+
+    .nav .mobile {
+        display: none;
+    }
+
+    .call,
+    .contact-email {
+        margin: 10px 0;
+    }
+
+    .contact-icons {
+        margin-bottom: 10px;
+    }
+
+    .crane i {
+        font-size: 35px;
+    }
+
+    .plan-icon i,
+    .map-icon i {
+        font-size: 20px;
+    }
+
+    .link {
+        padding-left: unset;
+    }
+
+    .about,
+    .link,
+    .link-services,
+    .have-question {
+        margin-bottom: 40px;
+    }
+
+    .joy-image {
+        width: 30%;
+
+    }
+
+    .joy-text {
+        width: 70%;
+    }
+
+    .joy-text p {
+        line-height: 1.5;
+        font-size: 15px;
+    }
+
+    .joy-left .container {
+        margin-left: 15%;
+    }
+
+    .joy-left h3 {
+        padding: unset;
+    }
+
+    .chart .chart-heading h3 {
+        font-size: 45px;
+    }
+
+    .chart .chart-button button {
+        padding: 15px 20px;
+        border-radius: 5px;
+    }
+}
+
+@media (min-width:425px) and (max-width:768px) {
+   .container-fluid{
+    width: 95%;
+    margin: auto;
+   }
+    .nav .nav-list,
+    .nav-bar .container-fluid{
+         width: 100%;
+    }
+     .nav {
+        padding: 10px 20px;
+    }
+
+    .nav .nav-list {
+        margin-top: 10px;
+    }
+
+    .nav .nav-list ul li,
+    .nav .nav-list ul li a {
+        display: block;
+    }
+
+    .nav .nav-list ul li a {
+        padding: 10px;
+    }
+
+    .nav .mobile {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .hero-section{
+        margin: unset;
+    }
+    .board .board-content {
+        width: unset;
+
+    }
+
+    .cards {
+        padding: unset;
+    }
+
+    .cards .card-image img {
+        object-fit: cover;
+    }
+
+    .chart .chart-button {
+        width: 25%;
+    }
+
+    .col1-image img {
+        height: 762px;
+        object-fit: cover;
+    }
+
+    .joy-right-section {
+        padding: 57px 0;
+    }
+    .about ul li {
+        width: unset;
+    }
+
+    .about,
+    .link,
+    .link-services,
+    .have-question {
+        width: 50%;
+    }
+
+    .link ul li,
+    .services ul li,
+     .have-question ul li {
+        margin-bottom: 20px;
+    }
+
+    .services,
+    .have-question {
+        margin-top: 10px;
+    }
+
+    .blog-entry {
+        width: 100%;
+    }
+
+    .project-image img {
+        height: 240px;
+        object-fit: cover;
+    }
+    .hammer-icon .hammer-text{
+            padding-left: 20px;
+    }
+    .video-pic{
+        width: 40%;
+    }
+    .video-text{
+        width: 60%;
+    }
+    .video-text p{
+     font-size: 13px;
+    line-height: 1.5;
+    padding-left: 10px;
+    }
+    .chip{
+         
+     margin: unset; 
+   
+   
+     right: unset; 
+    left: unset; 
+    
+     width: unset;
+    right: 27%;
+    }
+    .fitco-section{
+            height: 497px;
+    background-size: cover;
+    }
+}

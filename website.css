@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 90%;
+    margin: auto;
+}
+.icon-text{
+    float: left;
+}
+.icon-text .icon{
+    font-size: 70px;
+    float: left;
+    width: 16%;
+}
+.icon-text .n-text{
+ float: left;
+    width: 50%;
+    /* margin-top: 15px; */
+    border-left: 2px solid orange;
+    padding-left: 10px;
+        margin-left: 30px;
+}
+
+.n-menu{
+float: left;
+padding-top: 20px;
+
+}
+.n-menu .menu li{
+    float: left;
+    list-style: none;
+    font-size: 20px;
+    margin-right: 62px;
+   
+}
+.n-menu .menu li:hover{
+    color: black;
+    background-color: orange;
+    cursor: pointer;
+}
+.clear{
+    clear: both;
+}
+.additional{
+    background-image: url(luki.jpg);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px 0;  
+}  
+.paragraph{
+    width: 30%;  
+}
+  .para{
+    color: rgb(255, 232, 232);
+    background-color: royalblue;
+   line-height: 1.5;
+   font-size: 20px;
+    padding: 20px;
+    color: white;
+    
+
+
+}

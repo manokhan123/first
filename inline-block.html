@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline Block</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-size: initial;
+        }
+
+        body {
+            font-size: 0;
+        }
+
+        .header {
+            background-color: black;
+            font-size: 0;
+        }
+
+        .logo {
+            width: 20%;
+            background-color: blue;
+            height: 100px;
+            vertical-align: middle;
+            display: inline-block;
+        }
+
+        .logo h2 {
+            font-size: 40px;
+        }
+
+        .menu {
+            width: 60%;
+            background-color: green;
+            height: 100px;
+            vertical-align: middle;
+            display: inline-block;
+        }
+
+        .menu ul {
+            list-style: none;
+            font-size: 0;
+        }
+
+        .menu ul li {
+            display: inline-block;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            background-color: white;
+            color: black;
+            padding: 20px;
+            display: block;
+        }
+
+        .menu ul li a:hover {
+            color: white;
+            background-color: black;
+        }
+
+        .user {
+            width: 20%;
+            background-color: red;
+            height: 100px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .div1 {
+            width: 40%;
+            display: inline-block;
+            height: 50px;
+            background-color: black;
+        }
+
+        .div2 {
+            width: 40%;
+            display: inline-block;
+            height: 50px;
+            background-color: black;
+
+            margin-left: 20%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Inline Block -->
+    <div class="header">
+        <div class="logo">
+            <h2>Logo</h2>
+        </div>
+        <div class="menu">
+            <ul>
+                <li><a href="#">Menu Item 1</a></li>
+                <li><a href="#">Menu Item 2</a></li>
+                <li><a href="#">Menu Item 3</a></li>
+                <li><a href="#">Menu Item 4</a></li>
+                <li><a href="#">Menu Item 5</a></li>
+            </ul>
+        </div>
+        <div class="user">User</div>
+    </div>
+
+    <div class="div1"></div>
+    <div class="div2"></div>
+</body>
+
+</html>

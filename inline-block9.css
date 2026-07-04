@@ -1,0 +1,291 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-size: initial;
+    box-sizing: border-box;
+}
+
+.nav {
+    background-color: rgba(0, 0, 0, 0.568);
+    color: white;
+    font-size: 0;
+    padding: 0 10px;
+}
+
+.logo {
+    display: inline-block;
+    width: 10%;
+    font-size: 30px;
+    vertical-align: middle;
+}
+
+.menu {
+    display: inline-block;
+    width: 70%;
+    vertical-align: middle;
+
+}
+
+.menu ul {
+    list-style: none;
+    font-size: 0;
+
+}
+
+.menu ul li {
+    display: inline-block;
+    font-size: 20px;
+    /* margin-left: 30px; */
+    padding: 10px;
+}
+
+.menu li:hover,
+.menu li.active {
+    color: white;
+    background-color: black;
+}
+
+.search {
+    display: inline-block;
+    width: 20%;
+    vertical-align: middle;
+}
+
+.search input {
+    padding: 5px 0;
+
+
+}
+
+.content {
+    font-size: 0;
+    padding: 10px;
+}
+
+.content .left {
+    width: 20%;
+    display: inline-block;
+    /* border: 2px solid black; */
+    margin-top: 20px;
+}
+
+.content .left .synergize,
+.content .left .engage {
+    border: 1px solid black;
+    margin-bottom: 30px;
+
+
+}
+
+.content .left .synergize span,
+.content .left .engage span,
+.content .right .login span,
+.content .right .chart span {
+    font-size: 20px;
+    /* border-bottom: 1px solid black; */
+    text-align: center;
+    display: block;
+    background-color: rgb(245, 233, 219);
+    padding: 10px;
+
+}
+
+.content .left .synergize p,
+.content .left .engage p {
+    font-size: 15px;
+    border-top: 1px solid black;
+    padding: 10px;
+}
+
+.content .left .engage p {
+    border: none;
+}
+
+.content .left .engage button,
+.content .right .login button {
+    padding: 5px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+
+}
+
+.content .middle {
+    padding: 10px;
+    width: 60%;
+    vertical-align: top;
+    display: inline-block;
+    margin-top: 10px;
+
+
+
+
+}
+
+.middle .bar {
+
+    font-size: 0;
+    padding: 20px 20px;
+    color: green;
+    border: 1px solid black;
+    border-radius: 5px;
+
+}
+
+.middle .bar .bar2 {
+    width: 95%;
+    display: inline-block;
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.middle .bar .bar3 {
+    width: 5%;
+    display: inline-block;
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.middle .main-premier {
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.middle .main-premier .premier h1 {
+    font-size: 40px;
+}
+
+.middle .main-premier .premier p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.middle .main-premier .premier button {
+    background-color: transparent;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.main-comment {
+    font-size: 0;
+}
+
+.middle .main-premier .premier .main-comment .comment {
+    display: inline-block;
+    width: 70%;
+}
+
+.middle .main-premier .premier .main-comment .comment ul {
+    list-style: none;
+    display: inline-block;
+
+}
+
+.middle .main-premier .premier .main-comment .comment ul li {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 20px 10px 20px 0;
+}
+
+.middle .main-premier .premier .main-comment .comment ul a {
+    text-decoration: none;
+    font-size: 22px;
+
+}
+
+.middle .main-premier .premier .main-comment .keyword {
+    display: inline-block;
+    width: 30%;
+}
+
+.middle .main-premier .premier .main-comment .keyword button {
+    padding: 0 10px;
+    background-color: rgb(198, 196, 196);
+    color: white;
+
+}
+
+
+
+
+.content .right {
+    width: 20%;
+    display: inline-block;
+    /* border: 2px solid black; */
+
+
+}
+
+.right .login,
+.right .chart {
+    /* padding: 2px ; */
+    border: 1px solid black;
+    margin-bottom: 25px;
+}
+
+.right .login input {
+    margin: 10 10px;
+    padding: 10px;
+}
+
+.chart .text ul li {
+    padding: 0;
+    margin: 0;
+    margin: 5px 0;
+    background-color: #cecece;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+
+
+.chart .text ul li:first-child span {
+    background-color: green;
+    width: 100%;
+    color: white;
+    font-size: 13px;
+}
+
+.chart .text ul li:nth-child(2) span {
+    background-color: royalblue;
+    width: 80%;
+      color: white;
+    font-size: 13px;
+}
+
+.chart .text ul li:nth-child(3) span {
+    background-color: gold;
+    width: 45%;
+      color: white;
+    font-size: 13px;
+}
+
+.chart .text ul li:nth-child(4) span {
+    background-color: red;
+    width: 35%;
+      color: white;
+    font-size: 13px;
+}
+
+.right .heading {
+    font-size: 30px;
+    padding: 13px 0;
+}
+
+.right .photo {
+    background-color: orange;
+    padding: 85px;
+    font-weight: bold;
+}
+
+.right .photo p {
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.right .photo span {
+    color: white;
+}

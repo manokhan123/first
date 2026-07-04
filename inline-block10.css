@@ -1,0 +1,1075 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: initial;
+   
+}
+
+.nav {
+    background-color: grey;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+.navbar {
+    font-size: 0;
+
+}
+
+ 
+.navbar .charity {
+    width: 40%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navbar .charity h1 {
+    font-size: 60px;
+    color: orange;
+   
+}
+
+.menu-top {
+    display: inline-block;
+    font-size: 0;
+    width: 60%;
+    text-align: right;
+}
+
+.navbar .menu {
+    width: 33.3%;
+    display: inline-block;
+  
+}
+
+/* .navbar .menu:last-child{
+    padding-left: 5px;
+} */
+.navbar .menu .logo {
+    font-size: 0;
+}
+
+.navbar .menu .logo .icon {
+    display: inline-block;
+    padding: 10px;
+    background-color: yellow;
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.navbar .menu .logo .call {
+    display: inline-block;
+    text-align: left;
+    vertical-align: middle;
+  
+   
+}
+
+.navbar .menu .logo .call a {
+    text-decoration: none;
+    color: orange;
+    font-size: 30px;
+    vertical-align: bottom;
+
+}
+.head {
+    background-color: yellow;
+    font-size: 0;
+    padding: 10px;
+}
+
+.head.fixed-menu {
+    /* background-color: yellow;
+    font-size: 0;
+    padding: 10px; */
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9;
+    transition: 1s;
+    /* height: 60px; */
+    
+  
+}
+
+
+.head .list {
+    width: 85%;
+    display: inline-block;
+}
+
+.head .list a {
+    font-size: 30px;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.head .list-logo {
+    width: 15%;
+    display: inline-block;
+    text-align: right;
+}
+
+.head .list-logo i {
+    color: white;
+    font-size: 30px;
+    background-color: black;
+}
+
+.content {
+    background-color: whitesmoke;
+    padding: 50px 0;
+}
+
+.aside {
+    font-size: 0;
+
+}
+
+.aside .aside1 {
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 25px;
+}
+
+.aside .aside1 .aside1-heading h1 {
+    font-size: 80px;
+}
+
+.aside .aside1 .aside1-para p {
+    margin: 30px 0;
+    font-size: 30px;
+    color: royalblue;
+
+}
+
+.aside .aside1 .aside1-button button {
+    padding: 20px 40px;
+    margin-right: 20px;
+    border: none;
+}
+
+.aside .aside1 .aside1-button button:first-child {
+    background-color: yellow;
+
+}
+
+.aside .aside1 .aside1-button button:last-child {
+    background-color: green;
+
+}
+
+.aside .aside2 {
+    width: 50%;
+    display: inline-block;
+}
+
+.foter {
+    background-color: orange;
+    font-size: 0;
+    vertical-align: middle;
+    /* padding: 20px 0; */
+}
+
+.foter .youtube {
+    width: 10%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.foter .youtube i {
+    font-size: 50px;
+
+
+}
+
+.foter .foter-para {
+    width: 82%;
+    display: inline-block;
+    vertical-align: middle;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.foter .foter-para p {
+    font-size: 20px;
+}
+
+.foter .foter-button {
+    width: fit-content;
+    display: inline-block;
+    border: none;
+    vertical-align: middle;
+    text-align: right;
+    background-color: grey;
+    padding: 20px 0;
+    box-sizing: border-box;
+
+
+}
+
+.foter .foter-button button {
+    font-size: 20px;
+    padding: 30px 10px;
+    border: none;
+    transform: rotate(-90deg);   
+    background: transparent;
+    display: block;
+    margin-left: auto;
+    color: white;
+}
+
+.base-content {
+    font-size: 0;
+    padding: 50px 0;
+
+}
+
+.base-content .base-left {
+    width: 50%;
+    display: inline-block;
+}
+
+.base-content .base-left .base-pic{
+    position: relative;
+}
+.base-content .base-left .base-pic::before,
+.base-content .base-left .base-pic::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: "";
+    width: 35%;
+    height: 100px;
+    display: block;
+    background-color: white;    
+}
+.base-content .base-left .base-pic::after{
+    bottom: 0;
+    right: 0;    
+    top: unset;
+    left: unset;
+}
+.base-content .base-right {
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 50px 30px;
+}
+
+.base-content .base-right .john .about p {
+    font-size: 20px;
+}
+
+.base-content .base-right .john .join h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.base-content .base-right .john .lorem p {
+    font-size: 20px;
+    color: royalblue;
+}
+
+.base-content .base-right .aim {
+    font-size: 0;
+    padding: 40px 0;
+}
+
+.base-content .base-right .aim .mission {
+    width: 50%;
+    display: inline-block;
+}
+
+.base-content .base-right .aim .mission .our-mission h1 {
+    font-size: 20px;
+    margin: 10px 0;
+
+}
+
+.base-content .base-right .aim .mission .lorem p {
+    font-size: 20px;
+    color: royalblue;
+}
+
+.base-content .base-right .aim .thought {
+    width: 50%;
+    display: inline-block;
+    background-color: orange;
+    padding: 50px 0;
+    
+}
+.base-content .base-right .aim .thought .para{
+     
+    color: black;
+    text-align: center;
+}
+.base-content .base-right .aim .thought .para p{
+    font-size: 20px;
+}
+.base-content .base-right .aim .thought .button{
+    text-align: center;
+    margin-top: 20px;
+    border: none;
+
+}
+.base-content .base-right .aim .thought .button button{
+    padding: 10px 30px;
+    background-color: green;
+    color: white;
+    border: none;
+}
+.base-content .base-right .aim .mission .tick ul{
+    list-style: none;
+}
+
+.base-content .base-right .aim .mission .tick ul li{
+    margin-top: 10px;
+}
+.base-content .base-right .aim .mission .tick ul li i{
+    color: green;
+}
+.instruction{
+    font-size: 0;
+}
+.instruction .left-instruction{
+    width: 20%;
+    display: inline-block; 
+    background-color: rgba(0, 255, 255, 0.233);
+    padding: 75px 40px;
+      text-align: center;
+
+}
+.instruction .left-instruction .heading-portion h1{
+    font-size: 40px;
+       margin: 40px 0;
+      
+}
+.instruction .left-instruction .para-portion p {
+    font-size: 20px;
+    color: rgb(121, 125, 125);
+}
+.instruction .right-instruction{
+    font-size: 0;
+    width: 80%;
+    display: inline-block;
+    padding: 0 50px; 
+    vertical-align: top;
+
+}
+
+.instruction .right-instruction .card1 {
+    width: 33%;
+    display: inline-block;
+    margin-bottom: 10px;
+  
+}
+.instruction .right-instruction .card1 .card1-icon{
+    padding: 20px;
+    background-color: rgba(0, 255, 255, 0.23);
+    width: 40%;
+    font-size: 20px;
+    color: darkslategray;
+   
+}
+.instruction .right-instruction .card1 .card1-body h5{
+    font-size: 30px;
+    font-weight: normal;
+    margin: 10px 0;
+}
+.instruction .right-instruction .card1 .card1-body p{
+    font-size: 20px;
+    color: royalblue;
+    margin-bottom: 10px;
+}
+.instruction .right-instruction .card1 .card1-body a{
+    color: orange;
+    text-decoration: none;
+}
+.cards-text-portion{
+    font-size: 0;
+    margin: 20px 0;
+
+}
+.left-cards{
+    font-size: 0;
+    width: 50%;
+    font-size: 0;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+.left-cards .members{
+    width: 50%;
+    background-color: orange;
+    text-align: center;
+    padding:  50px 30px;
+    display: inline-block;
+ 
+}
+.left-cards .members i{
+    font-size: 50px;
+
+}
+.left-cards .members span{
+    display: block;
+    font-size: 50px;
+    font-weight: bold;
+}
+.left-cards .members p{
+    font-size: 20px;
+}
+.left-cards  .members.dimgrey{
+    background-color: grey;
+}
+.left-cards  .members.dimgrey i{
+    color: orange;
+}
+.right-text{
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px;
+}
+.question h5,.question h1,.question p{
+    margin: 20px;
+    
+}
+.question h5{
+    color: orange;
+    font-size: 30px;
+}
+.question h1{
+    font-size: 44px;
+}
+.question p{
+    color: rgba(65, 105, 225, 0.531);
+    font-size: 20px;
+}
+
+.list-answer ul{
+    list-style: none;
+}
+
+.list-answer ul li{
+    font-size: 20px;
+    margin-bottom: 5px;
+
+}
+.list-answer button{
+    border: none;
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+   
+}
+.donation{
+    text-align: center;
+   margin-top: 60px;
+
+}
+.donation .donation-tittle{
+    position: relative;
+}
+
+.donation .donation-tittle h5{
+    color: orange;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: normal;
+
+}
+.donation .donation-tittle::before{
+        position: absolute;
+    content: " ";
+    border: 1px solid orange;
+    top: 10px;
+    left: 430px;
+    width: 104px;
+}
+.donation .donation-tittle::after{
+        position: absolute;
+    content: " ";
+    border: 1px solid orange;
+    top: 10px;
+    right: 430px;
+    width: 104px;
+}
+.donation .donation-heading h1{
+    font-size: 40px;
+   margin-left: 330px;
+   width: 50%;
+   
+}
+.cards-portions {
+    font-size: 0;
+
+}
+
+
+.card-dataa {
+    width: 33%;
+    display: inline-block;
+    background-color: white;
+}
+
+.cards-portions .card-body .card-title {
+    font-size: 25px;
+    display: block;
+}
+
+.cards-portions .card-image {
+    width: 75%;
+    display: inline-block;
+}
+
+.cards-portions .card-body p {
+    color: rgb(121, 126, 136);
+    display: block;
+
+}
+
+.cards-portions .card-dataa .card-icon {
+    vertical-align: top;
+    display: inline-block;
+    background-color: #ede3d0;
+    padding: 70px 20px;
+    height: 300px;
+}
+
+.cards-portions .card-dataa .card-icon i {
+    display: block;
+    font-size: 20px;
+    padding: 8px;
+    color: #ffac00;
+}
+.door,.doora{
+    margin: 20px 0;
+    background-color: whitesmoke;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+}
+.doora{
+    display: inline-block;
+    vertical-align: top;
+}
+.door .door-heading h2,.doora .door-heading h2{
+    font-size: 58px;
+    padding: 50px;
+}
+.door .door-para p,.doora .door-para p{
+    font-size: 30px;
+    color: royalblue;
+    padding: 0 50px;
+}
+.door .door-buttons button,.doora .door-buttons button{
+    padding:  20px;
+    margin: 10px 10px;
+    background-color: #ffac00;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+.door .door-heading h2::before,.doora .door-heading h2::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 95px solid #ffac00;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+}
+.door .door-heading h2::after,.doora .door-heading h2::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border: 95px solid dimgray;
+
+    border-left-color: transparent;
+    border-top-color: transparent;
+}
+.needy-people{
+    font-size: 0;
+
+}
+.needy-people .doora{
+    width: 60%;
+
+}
+.doora .door-heading h2{
+    font-size: 25px;
+    margin-left: 5px;
+}
+.doora .door-para p{
+    font-size: 20px;
+}
+ .needy-right {
+       width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    background-color: #f2a408;
+    /* height: 406px; */
+    /* padding: 10px; */
+    margin: 20px 0;
+}
+
+
+
+.needy-right .form {
+    padding: 30px 16px 10px 20px;
+}
+
+.needy-right .form :first-child {
+    margin-bottom: 10px;
+}
+
+.needy-right .form input {
+    padding: 20px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.needy-right .form-form {
+    background-color: #ebd09a;
+    margin: 0px 20px;
+}
+
+.needy-right .form-form ul {
+    list-style: none;
+    width: 100%;
+    margin-bottom: 10px;
+
+
+}
+
+.needy-right .form-form ul li {
+    display: inline-block;
+    padding: 20px;
+   
+}
+
+.needy-right .form-form ul :hover,
+.needy-right .form-form ul .active {
+    background-color: white;
+
+}
+
+
+.needy-right .btn {
+    display: block;
+}
+
+.needy-right .btn button {
+    background-color: dimgray;
+         padding: 10px 170px;
+
+
+    margin: 15px 0px 25px 20px;
+    font-size: 19px;
+    border: none;
+}
+.sub {
+    background-color: #ffac00;
+    padding: 20px;
+
+    margin-top: 15px;
+}
+
+.sub h2 {
+    font-size: 40px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.sub .form-1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.sub .form-1 .field-group {
+    position: relative;
+    width: 60%;
+    margin: auto;
+}
+
+.sub .form-1 .field-group button i {
+    position: absolute;
+    cursor: pointer;
+    right: 10px;
+    top: 10px;
+    font-size: 30px;
+    color: #ffac00;
+
+}
+
+.sub .form-1 input {
+    padding: 10px;
+    font-size: 25px;
+    width: 100%;
+    outline: none;
+    border: none;
+}
+
+.sub .form-1 p {
+    padding: 15px;
+    color: rgb(121, 126, 136);
+
+}
+
+
+ .footer-discription {
+    background-color: black;
+    color: white;
+    padding: 40px;
+}
+
+.footer {
+    width: 24%;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 0;
+}
+.footer p {
+    color: gray;
+    margin-bottom: 20px;
+
+}
+.footer i{
+    padding: 5px;
+
+}
+   
+   
+
+.footer h2 {
+    padding: 10px 0;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.footer img {
+    width: 32%;
+    margin-right: 2%;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.footer img:nth-of-type(3n) {
+    margin-right: 0;
+} 
+
+
+.footer-discription .footer .card-icon {
+    margin-top: 5px;
+}
+
+.footer-discription .footer .card-icon i {
+    background-color: #ffac00;
+    color: black;
+    font-size: 25px;
+}
+
+.middle {
+    display: inline-block;
+    padding: 43px;
+    width: 24%;
+    vertical-align: top;
+    padding-top: 0;
+}
+
+.footer-discription .quick h2 {
+    padding: 7px 0px 8px 0px;
+    font-size: 25px;
+}
+
+.footer-discription .quick-link ul {
+    list-style: none;
+    display: inline-block;
+}
+
+.footer-discription .quick-link ul li {
+    margin-top: 10px;
+    color: rgb(121, 126, 136);
+
+
+}
+
+.quick-links {
+    padding: 10px;
+}
+
+.middle .quick .quick-links p {
+    color: rgb(121, 126, 136);
+    margin: 10px 0;
+
+
+}
+
+.feedback-section {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.feedback-section .text-portion {
+    height: unset;
+}
+
+.feedback-section .text-portion h2 {
+    padding-top: unset;
+    font-size: 40px;
+}
+
+.feedback {
+    padding: 50px 150px;
+    padding-right: 0;
+    position: relative;
+    vertical-align: top;
+}
+
+
+.feedback::before {
+    height: 100%;
+    width: 230px;
+    background-color: #ffac00;
+    content: "";
+    display: block;
+    position: absolute;
+    left: 50px;
+    top: 0;
+    z-index: -1;
+}
+
+.feedback .feedback-card {
+    font-size: 0;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+.feedback .feedback-card .feedback-image {
+    width: 40%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.feedback .feedback-card .feedback-text {
+    width: 60%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.feedback .feedback-card .feedback-text p {
+    padding-bottom: 10px;
+}
+
+.feedback-text .rating {
+    margin-bottom: 10px;
+}
+
+.feedback-text .rating i {
+    color: #ffac00;
+    font-size: 20px;
+}
+
+.feedback-text .feed-by {
+    font-size: 0;
+    margin-top: 10px;
+}
+
+.feed-by span {
+    color: rgb(121, 126, 136);
+
+}
+
+.feed-by .feed-title h3 {
+    font-size: 20px;
+    padding-bottom: 8px;
+}
+
+.feedback-text .feed-by i {
+    width: 15%;
+    display: inline-block;
+    font-size: 40px;
+    padding: 5px;
+    margin-right: 5%;
+    color: green;
+    background-color: #f5f4f4;
+}
+
+.feedback-text .feed-by .feed-title {
+    width: 80%;
+    display: inline-block;
+}
+
+
+/* --about-image-- */
+
+.about-image {
+    background-image: url(WWWWW.jpeg);
+}
+
+.about-image h2 {
+    font-size: 50px;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.about-image ul {
+    list-style: none;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 60px;
+}
+
+.about-image ul li {
+    display: inline-block;
+}
+
+.boxes {
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.door .door-h {
+    background-image: url(WWWWW.jpeg);
+}
+
+ .form-list {
+    margin-top: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+
+} 
+
+ .form-list .needy-left {
+    background-image: url(WWWWW.jpeg);
+
+}
+
+.about-image ul:nth-child(n) {
+    color: #f2a408;
+}
+
+
+/* for mapsection in contact */
+.map {
+    font-size: 0;
+    padding: 30px;
+}
+
+.left-map {
+    width: 40%;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+.left-map p {
+    color: #ffac00;
+    padding: 10px;
+}
+
+.left-map h2 {
+    font-size: 45px;
+}
+
+.left-map .contact-map {
+    width: 90%;
+    border: 0;
+    height: 300px;
+}
+
+.right-text {
+    width: 50%;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+.right-text h2 {
+    font-size: 20px;
+    padding: 16px 0px 20px 0px;
+}
+
+.right-text p {
+    color: rgb(121, 126, 136);
+    display: inline-block;
+    padding-bottom: 25px;
+
+}
+
+.right-text a:hover {
+    color: #ebd09a;
+}
+
+.right-text a {
+    text-decoration: none;
+    display: inline-block;
+    color: #ffac00;
+}
+
+.input {
+    width: 100%;
+}
+
+.input .input-left {
+    width: 48%;
+    display: inline-block;
+}
+
+.input .input-left input {
+    padding: 20px 50px 20px 10px;
+
+}
+
+.input .input-right {
+    width: 48%;
+    display: inline-block;
+
+}
+
+.input .input-right input {
+    padding: 20px 50px 20px 10px;
+
+}
+
+.right-text input {
+    padding: 20px;
+    display: block;
+    width: 94%;
+    margin-top: 10px;
+    outline: none;
+}
+
+.right-text textarea {
+    width: 94%;
+    margin-top: 10px;
+    padding: 10px;
+
+}
+
+.right-text button {
+    padding: 20px;
+    background-color: #ffac00;
+    margin-top: 10px;
+    border: none;
+}
+
+.right-text button:hover {
+    background-color: #f2a408;
+} 

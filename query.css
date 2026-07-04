@@ -1,0 +1,16 @@
+ @media (max-width:769px) {
+
+            .aside-top,
+            .aside-top:nth-child(2),
+            .aside-content,
+            .content {
+                width: 100%;
+                margin: 0;
+            }
+
+            .aside-top:nth-child(2),
+            .aside-content {
+                margin-top: 20px;
+            }
+
+        }

@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    border: 2px solid black;
+    height: 200px ;
+     width: 40%;
+    margin: 27px -54px -7px 85px;
+    float: left;
+}
+.logo{
+        font-size: 44px;
+    width: 13%;
+    background-color: blue;
+    border-radius: 50%;
+    text-align: center;
+    padding-bottom: 11px;
+    padding-left: -1px;
+    margin: 28px
+}
+.text{
+   width: 53%;
+    float: right;
+    margin-right: 97px;
+    margin-top: -92px;
+    font-size: 18px;
+}
+.text h3,p{
+    padding-bottom: 10px;
+}
+
+

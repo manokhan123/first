@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>CSS Selectors</title>
+    <style>
+         *{
+            background: purple;
+            margin: 50px;
+         }
+        .text-green{
+            color: green;                                             
+        }
+         
+        h3#uppercase{
+            text-transform: uppercase;   
+        }
+        h3,p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: red;
+            font-size: 30px;
+            text-transform: lowercase;
+        }  
+        
+    </style>
+</head>
+<body>
+    <h3>Selectors</h3>
+    by Tag/Element Name
+    By Classname
+    By Id
+    Group Selectors
+    By attribute
+    Global Selector
+    Seudo Selectors
+
+    Tag name
+    tagname{
+        property Name : property Value
+    }
+    .Classname{
+        property Name : property Value
+    }
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero beatae magni dolor nostrum fuga molestiae eius! Provident molestiae in earum, sunt esse, illo quibusdam totam distinctio ab officia repellat suscipit.</p>
+    <p class="text-green">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero beatae magni dolor nostrum fuga molestiae eius! Provident molestiae in earum, sunt esse, illo quibusdam totam distinctio ab officia repellat suscipit.</p>
+    <h3 class="text-green">This is heading having class text-green</h3>
+    <h3 id="uppercase">This is heading having class text-green</h3>
+    <h3 id="uppercase">This is heading having class text-green</h3>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.navbar{
+    width: 100%;
+
+}
+.navbar .solution{
+    font-size: 20px;
+    float: left;
+    margin-top: 10px;
+     
+}
+.navbar .menu{
+    float: right;
+    text-transform: uppercase;
+}
+.navbar .menu li{
+    float: left;
+    list-style: none;
+    margin-left: 50px;
+   padding: 20px 0;
+    
+}
+.navbar .menu li:hover{
+    color: white;
+    background-color: orange;
+    cursor: pointer;
+}
+.clear{
+    clear: both;
+}
+.image{
+    background-image: url(luki.jpg);
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    height: 500px;
+
+    padding: 100px 0px 0px 200px;
+}
+.image .i-text{
+    color: white;
+   
+    width: 30%;
+    line-height: 1.5;
+    font-size: 30px;
+}
+.image .i-text button{
+    padding: 10px 30px;
+
+}
+.full-response .icon{
+    font-size: 30px;
+}

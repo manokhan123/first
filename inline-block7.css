@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: initial;
+}
+.nav{
+    background-color: rgba(0, 0, 0, 0.67);
+    color: white;
+   font-size: 0;
+ padding: 0 20px;
+}
+.nav .project{
+    font-size: 20px;
+    width: 10%;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+.nav .menu{
+    display: inline-block;
+    width: 75%; 
+    vertical-align: middle;
+}
+
+.nav .menu ul {
+    list-style: none;
+    font-size: 0;
+}
+.nav .menu ul li{
+    display: inline-block;
+}
+.nav .menu a{
+    padding: 17px;
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+.nav .menu a:hover,.nav .menu a.active{
+    color: blue;
+    background-color: white;
+}
+.nav .login{
+    display: inline-block;
+    width: 15%;
+    vertical-align: middle;
+    text-align: right;
+}
+.main{
+    font-size: 0;
+    padding: 20px;
+}
+.side{
+    width: 20%;
+    background-color: rgb(197, 197, 202);
+    border: 2px solid rgb(172, 172, 174);
+    display: inline-block;
+    border-radius: 5px;
+    vertical-align:top;
+
+}
+.side .sidebar{
+    font-size: 15px;
+    /* margin: 5px; */
+    padding: 10px;
+
+}
+.side .link {
+    list-style: none;
+}
+.side .link li{
+    cursor: pointer;
+    padding: 10px;
+}
+.side .link li:hover,
+.side .link li.active{
+    background-color: blue;
+    color: white;
+}
+.right{
+width:80%;
+display: inline-block;
+vertical-align: top;   
+padding: 0 0px 0 20px ;
+}
+.content{
+    background-color: rgb(197, 197, 202);
+    border: 2px solid rgb(172, 172, 174);
+    display: inline-block;
+    border-radius: 5px;
+    vertical-align: top;
+  
+    padding:100px 50px;
+}
+.content h1 {
+    font-size: 40px;
+}
+.content p{
+    
+    font-size: 20px;
+}
+.content button {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+.footer{
+font-size: 0;   
+}
+
+.footer .heading{
+    margin-top: 50px;
+    width: 32%;
+    margin-right: 2%;
+    display: inline-block;
+
+}
+
+.footer .heading:nth-child(3n){
+ margin-right: 0;   
+}
+.footer .heading h1{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.footer .heading p{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.footer .heading button{
+    font-size: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    padding: 5px;
+
+}

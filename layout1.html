@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Layout 1</title>
+<style>
+    *{
+        box-sizing: border-box;
+    }
+    .sect{
+        border:2px solid black;
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .header{
+        background-color: red;
+    }
+    
+    .nav
+    {
+        background-color: blue;
+    }
+    
+    .section{
+        background-color: gold;
+    }
+    
+    .article{
+        background-color: orange;
+    }
+    
+    .footer{
+        clear: both;
+        background-color: grey;
+    }
+    
+    .content{
+        width: 59.5%;
+        /* background-color: green; */
+        float: left;
+    }
+    
+    .aside{
+        width: 39.5%;
+        background-color: purple;
+        float: right;
+        height: 120px;
+
+    }
+</style>
+</head>
+<body>
+    
+    <div class="header sect">
+        <p>header</p>
+    </div>
+    <div class="nav sect">
+        <p>nav</p>
+    </div>
+    <div class="content">
+        <div class="section sect">
+            <p>section</p>
+        </div>
+        <div class="section sect">
+            <p>section</p>
+        </div>
+    </div>
+    <div class="aside sect">
+        <p>Aside</p>
+    </div>
+    
+    <!-- <div class="section sect">
+        <p>section</p>
+    </div>
+    <div class="article sect">
+        <p>article</p>
+    </div> -->
+    <div class="footer sect">
+        <p>footer</p>
+    </div>
+</body>
+</html>

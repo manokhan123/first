@@ -1,0 +1,10 @@
+@media (max-width:769px) {
+    .navbar .charity{
+        width: 100%;
+        text-align: center;
+
+    }
+    .menu-top{
+        display: none;
+    } 
+}

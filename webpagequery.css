@@ -1,0 +1,7 @@
+@media (max-width:425px) {
+    .banner .banner-text,
+    .about .about-content{
+        width: 100%;
+        margin: 0;  
+    }
+}

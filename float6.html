@@ -1,0 +1,329 @@
+<html>
+
+<head>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .first {
+            width: 100%;
+            height: 50px;
+            border: 2px solid black;
+            background-color: blue;
+            display: flex;
+        }
+
+        .name {
+            color: white;
+            padding: 10px;
+
+        }
+
+        .menu li {
+            list-style: none;
+            float: left;
+            color: white;
+
+            padding: 10px 20px 10px 20px;
+            cursor: pointer;
+
+        }
+
+        .menu li:hover {
+            color: black;
+            background-color: white;
+        }
+
+        .user {
+            color: white;
+            padding: 10px 20px 10px 800px;
+        }
+
+        .side {
+            margin: 20px;
+            border: 0px solid gray;
+            width: 20%;
+            height: 600px;
+            padding: 20px;
+            line-height: 1.5;
+            float: left;
+            border-radius: 5px;
+            background-color: rgba(128, 128, 128, 0.143);
+        }
+
+        .second h5 {
+            text-transform: uppercase;
+        }
+
+        .second li {
+            list-style: none;
+        }
+
+        .second li:hover {
+            background-color: blue;
+            color: white;
+        }
+
+        .right {
+            float: right;
+            width: 75%;
+            margin: 20px 20px 0px 2px;
+
+        }
+
+        .third {
+            border: 0px solid gray;
+            /*this is to be removed  */
+            border-radius: 5px;
+            padding: 50px 50px 50px 50px;
+            line-height: 2;
+            background-color: rgba(128, 128, 128, 0.095);
+            background-image: url(mano.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+        .third h1{
+            width: fit-content;
+            position: relative;
+        }
+        .third h1::before{
+            content: "";
+            width: 50%;
+            height: 100%;
+            display: block;
+            position: absolute;
+            border-bottom: 10px solid red;
+            border-left: 10px solid red;
+            top: -10px;
+            border-radius: 10px;
+            left: -10px;
+        }
+        .third h1::after{
+            top: -10px;
+            width: 50%;
+            height: 100%;
+            right: -10px;
+            border-radius: 10px;
+            border-right: 10px solid green;
+            border-top: 10px solid green;
+            position: absolute;
+            display: block;
+            content: "";
+        }
+
+        .third p {
+            font-size: large;
+        }
+
+        .third button {
+            border: 2px solid gray;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: rgba(0, 0, 255, 0.26);
+        }
+
+        .third button:hover {
+            color: white;
+            background-color: gray;
+
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        .forth {
+            /* border: 2px solid black; */
+            /* width: 75%;
+        height: 600px;
+        float: right;
+         margin: 0px 20px 0px 20px; */
+        }
+
+        .pehla {
+            /* border: 2px solid black; */
+            width: 33.33%;
+            line-height: 1.5;
+            padding: 10px;
+            float: right;
+            position: relative;
+        }
+        .pehla .heart{
+            color: whitesmoke;
+            font-size: 50px;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            transform: scale(1);
+            transition: all .8s ease-in-out;
+        }
+        .pehla .heart:hover{
+            color: red;
+            transform: scale(1.2);
+        }
+        .pehla button {
+            margin-top: 16px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: rgba(0, 0, 255, 0.124);
+
+        }
+
+        .pehla button:hover {
+            color: black;
+            background-color: gray;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="first">
+        <Div class="name">
+            <h3>
+               Project Name 
+            </h3>
+        </Div>
+        <div class="menu">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div class="user">
+            <p>Logged in as Uername </p>
+        </div>
+
+    </div>
+    <div class="side">
+        <div class="second">
+            <h5>sidebar </h5>
+            <ul>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+            </ul>
+
+
+            <h5>sidebar </h5>
+            <ul>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+            </ul>
+
+
+
+            <h5>sidebar </h5>
+            <ul>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+                <li>Link</li>
+            </ul>
+        </div>
+    </div>
+    <div class="right">
+        <div class="third">
+            <h1>HELLO , WORLD!</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo magni omnis nostrum, reprehenderit
+                odio hic quam pariatur quisquam perferendis earum doloremque, cumque deserunt amet labore qui placeat
+                aspernatur. Eaque, sapiente?
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi repellendus rem numquam tempore
+                expedita. Eligendi, ipsum repudiandae. Mollitia aut aliquam odio nobis perspiciatis, dolores harum rem
+                ipsum praesentium autem assumenda?
+            </p>
+            <button>Learn more>></button>
+
+
+        </div>
+        <div class="forth">
+            <div class="pehla">
+                <span class="heart">&hearts;</span>
+                <h1>Heading</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+
+            </div>
+
+            <div class="pehla">
+                <h1>Heading</h1>
+                <span class="heart">&hearts;</span>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+
+            </div>
+
+            <div class="pehla">
+                <span class="heart">&hearts;</span>
+                <h1>Heading</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+
+            </div>
+
+            <div class="pehla">
+                <h1>Heading</h1>
+                <span class="heart">&hearts;</span>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+
+            </div>
+
+            <div class="pehla">
+                <span class="heart">&hearts;</span>
+                <h1>Heading</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+
+            </div>
+
+
+            <div class="pehla">
+                <h1>Heading</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus ipsum cumque ea repellat explicabo
+                    molestiae sint expedita animi voluptatibus inventore voluptate sunt itaque exercitationem, aut
+                    tenetur aliquam fugit, dolor culpa.</p>
+
+                <button>View Details>></button>
+                <span class="heart">&hearts;</span>
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+</body>
+
+</html>
